@@ -46,4 +46,4 @@ A fun and addictive endless runner game featuring Sonic! Jump over obstacles, co
 
 ## 📝 License
 
-Free to use and modify. Have fun! 
+MIT License - Free to use and modify. Have fun! 
