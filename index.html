@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonic Runner Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Sonic Runner</h1>
+        <div class="game-info">
+            <div class="score-container">
+                <span class="label">Score:</span>
+                <span id="score">0</span>
+            </div>
+            <div class="high-score-container">
+                <span class="label">High Score:</span>
+                <span id="highScore">0</span>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="400"></canvas>
+        <div class="controls">
+            <p id="gameStatus">Press SPACE or Click to Start!</p>
+            <button id="startButton">Start Game</button>
+            <button id="restartButton" style="display: none;">Restart</button>
+        </div>
+        <div class="instructions">
+            <h3>How to Play:</h3>
+            <ul>
+                <li>Press <strong>SPACE</strong> or <strong>CLICK</strong> to jump</li>
+                <li>Avoid the obstacles (red blocks)</li>
+                <li>Collect rings (gold circles) for bonus points</li>
+                <li>Survive as long as possible!</li>
+            </ul>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
